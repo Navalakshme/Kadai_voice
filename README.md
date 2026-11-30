@@ -41,4 +41,3 @@ Tamil/Kannada confirmation text is shown in the selected language, including whe
 Records and invoices remain in localStorage in this browser and origin. This is not multi-device cloud storage or a multi-user authenticated app. Download regular backups through Store & backup. Browser storage limits apply, especially to attachments; failed saves remain unsaved and display an error.
 
 The app retains no microphone audio; the chosen dictation service handles its audio. No payment transfers, full stock accounting, automatic invoice OCR or tax filing are implemented. Tracked gross profit subtracts matched wholesale item costs from those sales only; it is not net profit and excludes rent, wages, waste, taxes and sales without recorded quantities. Summaries cover recorded entries only. No Wispr development usage is claimed; document actual use separately for the competition.
-
