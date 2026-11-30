@@ -6,7 +6,7 @@ Single-store browser app for customer bills, credit, change owed, repayments, su
 
 Requires Node.js 20+. No dependencies or build step. Run node server.mjs, then open http://127.0.0.1:4173. Leave the server running while using the app. Check ledger calculations with node --test tests/ledger.test.mjs.
 
-For the hackathon Docker check, run `docker compose up --build` from this directory, then open http://localhost:4173. The container needs no API keys, database or environment file. Stop it with `docker compose down`. The voice microphone still needs a browser that supports speech recognition and microphone access; Docker only serves the app.
+The hackathon requires `docker-compose.yml`. Run `docker compose up --build` from this directory, then open http://localhost:4173. The container needs no API keys, database or environment file. Stop it with `docker compose down`. The voice microphone still needs a browser that supports speech recognition and microphone access; Docker only serves the app.
 
 ## Voice input
 
@@ -41,3 +41,4 @@ Tamil/Kannada confirmation text is shown in the selected language, including whe
 Records and invoices remain in localStorage in this browser and origin. This is not multi-device cloud storage or a multi-user authenticated app. Download regular backups through Store & backup. Browser storage limits apply, especially to attachments; failed saves remain unsaved and display an error.
 
 The app retains no microphone audio; the chosen dictation service handles its audio. No payment transfers, full stock accounting, automatic invoice OCR or tax filing are implemented. Tracked gross profit subtracts matched wholesale item costs from those sales only; it is not net profit and excludes rent, wages, waste, taxes and sales without recorded quantities. Summaries cover recorded entries only. No Wispr development usage is claimed; document actual use separately for the competition.
+
